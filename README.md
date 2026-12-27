@@ -1,10 +1,10 @@
 <p>
   <a href="https://chenho2000.github.io/">
     <picture>
-      <source media="(max-width: 650px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 939px) and (prefers-color-scheme: dark)" srcset="./assets/cover-mobile-dark.webp">
-      <source media="(max-width: 650px), (min-width: 768px) and (max-width: 939px)" srcset="./assets/cover-mobile.webp">
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/cover-dark.webp">
-      <img width="100%" src="./assets/cover.webp" alt="Hongyu Chen, Associate Director, AI Model Methodology at RBC Capital Markets in Toronto, Canada. Visit my website.">
+      <source media="(max-width: 650px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 939px) and (prefers-color-scheme: dark)" srcset="./assets/c7-wordmark-mobile-dark.webp">
+      <source media="(max-width: 650px), (min-width: 768px) and (max-width: 939px)" srcset="./assets/c7-wordmark-mobile.webp">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/c7-wordmark-dark.webp">
+      <img width="100%" src="./assets/c7-wordmark.webp" alt="Hongyu Chen, Associate Director, AI Model Methodology at RBC Capital Markets in Toronto, Canada. Visit my website.">
     </picture>
   </a>
 </p>
