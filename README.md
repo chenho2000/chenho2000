@@ -31,4 +31,4 @@ How do you keep track of one kangaroo when there are two in the frame? We compar
 A YOLOv11 detector distinguishes Tim Hortons cups from generic paper cups. The API runs in Docker with health checks and Grafana monitoring.
 
 `03` &nbsp; **[VS File System ↗](https://github.com/chenho2000/File-System-Implementation)**<br>
-Ming Gong and I built an EXT-based file system in C. It tracks free blocks and inodes with bitmaps and groups adjacent blocks to reduce fragmentation.
+I built an EXT-based file system in C. It tracks free blocks and inodes with bitmaps and groups adjacent blocks to reduce fragmentation.
