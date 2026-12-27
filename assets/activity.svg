@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 333" role="img" aria-labelledby="title desc">
+<title id="title">GitHub activity. 412 contributions since 2020, 23 public repositories.</title>
+<desc id="desc">Contributions by year. 2020: 131, 2021: 43, 2022: 8, 2023: 28, 2024: 89, 2025: 68, 2026: 45. Original repositories by primary language. Jupyter Notebook: 6, Python: 5, C: 4, HTML: 2, TeX: 2, JavaScript: 1.</desc>
+<style>
+text {font-family:Arial,sans-serif;fill:#F5F9F8}
+.mono {font-family:'Courier New',monospace;letter-spacing:1.2px;fill:#85CED1}
+.value {font-weight:700;letter-spacing:-3px}
+.muted {fill:#B5CCCF}
+@media (prefers-reduced-motion:no-preference) {
+  .trace {animation:draw 1.6s ease-out}
+  .point {animation:pulse 1.8s ease-out}
+  @keyframes pulse {0%,100% {stroke-width:3px} 50% {stroke-width:7px}}
+  @keyframes draw {from {stroke-dashoffset:1} to {stroke-dashoffset:0}}
+}
+</style>
+<path fill="#10252B" d="M0 0H1080V309l-24 24H0Z"/>
+<path transform="translate(54 33) skewX(-22)" fill="#85CED1" d="M0 0h4v15H0zM7 0h4v15H7zM14 0h4v15H14z"/>
+<text x="84" y="47" font-size="17" class="mono" text-anchor="start">GITHUB ACTIVITY</text>
+<text x="1030" y="47" font-size="17" class="mono" text-anchor="end">2020 — 2026</text>
+<text x="47" y="137" font-size="79" class="value" text-anchor="start">412</text>
+<text x="50" y="173" font-size="24" class="muted" text-anchor="start">Contributions</text>
+<text x="274" y="137" font-size="79" class="value" text-anchor="start">23</text>
+<text x="277" y="173" font-size="24" class="muted" text-anchor="start">Public repos</text>
+<path d="M510 75 L593 121 L676 139 L758 128 L841 97 L924 108 L1007 120 V149 H510Z" fill="#85CED1" opacity=".09"/>
+<path d="M510 75 L593 121 L676 139 L758 128 L841 97 L924 108 L1007 120" fill="none" stroke="#5EABB0" stroke-width="3" stroke-linejoin="round"/>
+<path d="M510 75 L593 121 L676 139 L758 128 L841 97 L924 108 L1007 120" fill="none" stroke="#85CED1" stroke-width="3" stroke-linejoin="round" class="trace" pathLength="1" stroke-dasharray="1"/>
+<circle cx="510" cy="75" r="5" fill="#10252B" stroke="#85CED1" stroke-width="3" class="point"/>
+<text x="510" y="59" font-size="19" class="" text-anchor="middle">131</text>
+<text x="510" y="177" font-size="16" class="muted" text-anchor="middle">2020</text>
+<circle cx="593" cy="121" r="5" fill="#10252B" stroke="#85CED1" stroke-width="3" class="point"/>
+<text x="593" y="105" font-size="19" class="" text-anchor="middle">43</text>
+<text x="593" y="177" font-size="16" class="muted" text-anchor="middle">2021</text>
+<circle cx="676" cy="139" r="5" fill="#10252B" stroke="#85CED1" stroke-width="3" class="point"/>
+<text x="676" y="123" font-size="19" class="" text-anchor="middle">8</text>
+<text x="676" y="177" font-size="16" class="muted" text-anchor="middle">2022</text>
+<circle cx="758" cy="128" r="5" fill="#10252B" stroke="#85CED1" stroke-width="3" class="point"/>
+<text x="758" y="112" font-size="19" class="" text-anchor="middle">28</text>
+<text x="758" y="177" font-size="16" class="muted" text-anchor="middle">2023</text>
+<circle cx="841" cy="97" r="5" fill="#10252B" stroke="#85CED1" stroke-width="3" class="point"/>
+<text x="841" y="81" font-size="19" class="" text-anchor="middle">89</text>
+<text x="841" y="177" font-size="16" class="muted" text-anchor="middle">2024</text>
+<circle cx="924" cy="108" r="5" fill="#10252B" stroke="#85CED1" stroke-width="3" class="point"/>
+<text x="924" y="92" font-size="19" class="" text-anchor="middle">68</text>
+<text x="924" y="177" font-size="16" class="muted" text-anchor="middle">2025</text>
+<circle cx="1007" cy="120" r="5" fill="#10252B" stroke="#85CED1" stroke-width="3" class="point"/>
+<text x="1007" y="104" font-size="19" class="" text-anchor="middle">45</text>
+<text x="1007" y="177" font-size="16" class="muted" text-anchor="middle">2026</text>
+<path d="M50 202h980" stroke="#38575E"/>
+<text x="50" y="239" font-size="16" class="mono" text-anchor="start">PRIMARY LANGUAGE BY REPO</text>
+<text x="1030" y="239" font-size="16" class="mono" text-anchor="end">20 NON-FORK REPOS</text>
+<path d="M50.0 262h291.2" stroke="#8DDBDD" stroke-width="9"/>
+<path d="M345.2 262h242.0" stroke="#59A8E9" stroke-width="9"/>
+<path d="M591.2 262h192.8" stroke="#F3BD80" stroke-width="9"/>
+<path d="M788.0 262h94.4" stroke="#D699BC" stroke-width="9"/>
+<path d="M886.4 262h94.4" stroke="#A7A2EF" stroke-width="9"/>
+<path d="M984.8 262h45.2" stroke="#A3D59C" stroke-width="9"/>
+<circle cx="55" cy="296" r="5" fill="#8DDBDD"/>
+<text x="69" y="303" font-size="19" class="" text-anchor="start">Jupyter Notebook  6</text>
+<circle cx="320.4" cy="296" r="5" fill="#59A8E9"/>
+<text x="334.4" y="303" font-size="19" class="" text-anchor="start">Python  5</text>
+<circle cx="485.79999999999995" cy="296" r="5" fill="#F3BD80"/>
+<text x="499.8" y="303" font-size="19" class="" text-anchor="start">C  4</text>
+<circle cx="601.1999999999999" cy="296" r="5" fill="#D699BC"/>
+<text x="615.2" y="303" font-size="19" class="" text-anchor="start">HTML  2</text>
+<circle cx="746.5999999999999" cy="296" r="5" fill="#A7A2EF"/>
+<text x="760.6" y="303" font-size="19" class="" text-anchor="start">TeX  2</text>
+<circle cx="881.9999999999999" cy="296" r="5" fill="#A3D59C"/>
+<text x="896" y="303" font-size="19" class="" text-anchor="start">JavaScript  1</text>
+</svg>
