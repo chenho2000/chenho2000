@@ -1,8 +1,8 @@
 <p>
   <a href="https://chenho2000.github.io/">
     <picture>
-      <source media="(max-width: 650px) and (prefers-color-scheme: dark)" srcset="./assets/cover-mobile-dark.webp">
-      <source media="(max-width: 650px)" srcset="./assets/cover-mobile.webp">
+      <source media="(max-width: 650px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 939px) and (prefers-color-scheme: dark)" srcset="./assets/cover-mobile-dark.webp">
+      <source media="(max-width: 650px), (min-width: 768px) and (max-width: 939px)" srcset="./assets/cover-mobile.webp">
       <source media="(prefers-color-scheme: dark)" srcset="./assets/cover-dark.webp">
       <img width="100%" src="./assets/cover.webp" alt="Hongyu Chen, Associate Director, AI Model Methodology at RBC Capital Markets in Toronto, Canada. Visit my website.">
     </picture>
@@ -16,7 +16,7 @@ I’m Hongyu, a computer scientist in Toronto. I work on AI model methodology at
 <p>
   <a href="https://github.com/chenho2000?tab=repositories">
     <picture>
-      <source media="(max-width: 650px)" srcset="./assets/activity-mobile.svg">
+      <source media="(max-width: 650px), (min-width: 768px) and (max-width: 939px)" srcset="./assets/activity-mobile.svg">
       <img width="100%" src="./assets/activity.svg" alt="GitHub activity since 2020. 413 contributions, 23 public repositories. Primary languages excluding forks and unclassified repositories: Jupyter Notebook (6), Python (5), C (4), HTML (2), TeX (2), JavaScript (1).">
     </picture>
   </a>
