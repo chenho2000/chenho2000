@@ -17,7 +17,7 @@ I’m Hongyu, a computer scientist in Toronto. I work on AI model methodology at
   <a href="https://github.com/chenho2000?tab=repositories">
     <picture>
       <source media="(max-width: 650px), (min-width: 768px) and (max-width: 939px)" srcset="./assets/activity-mobile.svg">
-      <img width="100%" src="./assets/activity.svg" alt="GitHub activity since 2020. 413 contributions, 23 public repositories. Primary languages excluding forks and unclassified repositories: Jupyter Notebook (6), Python (5), C (4), HTML (2), TeX (2), JavaScript (1).">
+      <img width="100%" src="./assets/activity.svg" alt="GitHub activity since 2020. 423 contributions, 23 public repositories. Primary languages excluding forks and unclassified repositories: Jupyter Notebook (6), Python (5), C (4), HTML (2), TeX (2), JavaScript (1).">
     </picture>
   </a>
 </p>
